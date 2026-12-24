@@ -94,12 +94,11 @@ public class Main {
             counts.put(c, counts.getOrDefault(c, 0) + 1);
         }
 
-        // Pass 2: remember the min so far
+        // Pass 2: remember the best so far
         char less = '_';
         for (int i = 0; i < word.length(); i++) {
             char c = word.charAt(i);
             if (counts.get(c) == 1) {
-                counts.get(c);
                 less = c;
                 break;
             }
