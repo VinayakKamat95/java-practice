@@ -36,6 +36,7 @@ public class Main {
         System.out.println("firstNonRepeating = " + firstNonRepeating("aabb"));
         System.out.println("firstNonRepeating = " + firstNonRepeating(""));
         System.out.println("firstNonRepeating = " + firstNonRepeating("a"));
+        System.out.println("firstNonRepeating = " + firstNonRepeating("abc"));
 
         Map<Employee, String> map = new HashMap<>();
         map.put(new Employee(101), "Ravi");
@@ -93,13 +94,14 @@ public class Main {
             counts.put(c, counts.getOrDefault(c, 0) + 1);
         }
 
-        // Pass 2: remember the best so far
+        // Pass 2: remember the min so far
         char less = '_';
         for (int i = 0; i < word.length(); i++) {
             char c = word.charAt(i);
             if (counts.get(c) == 1) {
                 counts.get(c);
                 less = c;
+                break;
             }
         }
         return less;

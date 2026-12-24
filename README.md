@@ -12,7 +12,7 @@ All code is in [`Main.java`](src/main/java/org/example/Main.java).
 |---|---|
 | Count the vowels in a word | `countVowels` |
 | Find the most frequent letter | `mostFrequent` |
-| Find the first non-repeating letter (practice attempt) | `firstNonRepeating` |
+| Find the first non-repeating letter | `firstNonRepeating` |
 
 It also has two short demos:
 
