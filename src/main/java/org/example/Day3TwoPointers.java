@@ -76,15 +76,14 @@ public class Day3TwoPointers {
     private static boolean hasPairWithSum(int[] nums, int target) {
         int left = 0;
         int right = nums.length -1;
-        int sum = nums[left] + nums[right];
         while (left < right){
-            if(sum == target){
+            if(nums[left] + nums[right] == target){
                 return true;
             }
-            else if(sum < target){
+            else if(nums[left] + nums[right] < target){
                 left++;
             }
-            else{
+            else if(nums[left] + nums[right] > target){
                 right--;
             }
         }
