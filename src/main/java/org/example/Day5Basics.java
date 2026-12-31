@@ -72,7 +72,7 @@ public class Day5Basics {
         t1.findBug();    // Vinayak found a bug
         t1.drive();
 
-        Tester t2 = new Tester("Sachin");   // red error/ parent's constructor
+        Tester t2 = new Tester("Sachin");   // passes the name to the parent's constructor
         System.out.println(t2.name);  // Sachin
         t2.sayHello();
         t2.work();  // Sachin is testing using abstract
@@ -80,6 +80,12 @@ public class Day5Basics {
         Developer d1 = new Developer("Amit");
         d1.work();
 //        d1.drive(); // Cannot resolve method 'drive' in 'Developer'
+
+        Person p = new Developer("Amit");
+        p.work();        // Amit is Developing
+
+        CanDrive c = new Tester("Sachin");
+        c.drive();       // Sachin is driving
     }
 }
 
