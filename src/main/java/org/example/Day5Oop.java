@@ -6,7 +6,7 @@ public class Day5Oop {
         page.open();
         System.out.println(page.isLoaded());
 
-        BasePage login = new LoginPage();
+        BasePage login = new org.example.LoginPage();
         login.open();
     }
 }
